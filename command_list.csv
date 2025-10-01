@@ -1,0 +1,56 @@
+    1  config --global user.name "Dmytro"
+    2  git config --global user.name "Dmytro"
+    3  git config --global user.email dmytro.monz@gmail.com
+    4  git config --list --show-origin
+    5  git clone https://github.com/dmytromonz-byte/HW_10.git
+    6  pwd
+    7  ls
+    8  cd HW_10/
+    9  pwd
+   10  ls
+   11  touch text_ignore.txt
+   12  ls
+   13  git status
+   14  ls
+   15  ls
+   16  git status
+   17  git add
+   18  git add .
+   19  git commit -m
+   20  git commit
+   21  git status
+   22  git config --global user.name "Dmytro"
+   23  git config --global user.email dmytro.monz@gmail.com
+   24  git clone https://github.com/dmytromonz-byte/HW_10.2.git
+   25  cd HW_10.2/
+   26  git status
+   27  touch text_ignore.txt
+   28  git status
+   29  git status
+   30  git add text_ignore.txt 
+   31  git commit -m "text_ignore.txt created"
+   32  git status
+   33  add .gitignore
+   34  git status
+   35  git add .gitignore
+   36  git status
+   37  git commit -m "text_ignore.txt created"
+   38  ls
+   39  touch main_test.txt
+   40  git add main_test.txt 
+   41  git commit -m "main_test.txt created"
+   42  git checkout -b develop
+   43  git checkout develop
+   44  touch develop.txt
+   45  git add develop.txt 
+   46  git status
+   47  git commit -m "New branch and file created"
+   48  git status
+   49  git add develop.txt 
+   50  git status
+   51  git commit -m "develop.txt changed"
+   52  git checkout main 
+   53  git merge develop 
+   54  git status
+   55  git log
+   56  history > command_list.csv
